@@ -1,0 +1,5 @@
+Product ID,Product Name,Price,Quantity,Stock,Net Pay
+123,Product 1,10.0,2,5,20.0
+456,Product 2,15.0,3,10,45.0
+789,Product 3,8.0,4,8,32.0
+Total Net Pay,,,,,23.0
